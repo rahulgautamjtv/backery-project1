@@ -1,0 +1,87 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sweet Crumbs | Premium Bakery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">Sweet<span>Crumbs.</span></div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#menu">Our Cakes</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <button class="cart-btn" onclick="toggleCart()">
+        🛒 Cart (<span id="cart-count">0</span>)
+    </button>
+</header>
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <p class="tagline">FRESHLY BAKED WITH LOVE</p>
+        <h1>Life is Better<br>With <span>Sweet Cakes.</span></h1>
+        <p>
+            Discover delicious cakes, cupcakes and pastries
+            made with love and premium ingredients.
+        </p>
+        <a href="#menu" class="main-btn">Explore Cakes →</a>
+    </div>
+
+    <div class="hero-image">
+        <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=900&q=85" alt="Delicious chocolate cake">
+    </div>
+</section>
+
+<section class="menu" id="menu">
+    <p class="tagline">OUR SPECIAL MENU</p>
+    <h2>Explore Our <span>Delicious Cakes</span></h2>
+
+    <div class="products" id="products"></div>
+</section>
+
+<section class="about" id="about">
+    <div>
+        <p class="tagline">OUR STORY</p>
+        <h2>Baked With Love,<br>Made For Happiness.</h2>
+        <p>We create beautiful and delicious cakes using
+        quality ingredients and a passion for baking.</p>
+    </div>
+</section>
+
+<section class="contact" id="contact">
+    <h2>Make Your Day Sweeter!</h2>
+    <p>Contact us for birthday cakes and special orders.</p>
+    <a href="mailto:hello@sweetcrumbs.example" class="main-btn">Contact Us</a>
+</section>
+
+<footer>
+    <h2>Sweet<span>Crumbs.</span></h2>
+    <p>© 2026 Sweet Crumbs Bakery. All Rights Reserved.</p>
+</footer>
+
+<!-- Shopping Cart -->
+<div class="cart-panel" id="cart-panel">
+    <div class="cart-header">
+        <h2>My Shopping Cart</h2>
+        <button onclick="toggleCart()">✕</button>
+    </div>
+
+    <div id="cart-items"></div>
+
+    <div class="cart-total">
+        <h3>Total: ₹<span id="total">0</span></h3>
+        <button onclick="checkout()">Checkout Now →</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
